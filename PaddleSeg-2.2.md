@@ -1,8 +1,8 @@
 # 新特性
 
 * CVPR 2021 AutoNUE语义分割赛道 **冠军方案** 开源！
-* 全新开源的超轻量级人像分割模型PPSeg，基于百度自采的大规模半身人像数据训练，适用于 **视频会议** 等半身像场景
-* 新增交互式分割应用场景，基于**seed based SOTA模型RITM** 提供了基于 **人像** 和 **COCO+LVIS** 训练的权重
+* 全新开源的超轻量级人像分割模型PPSeg，基于自采的大规模半身人像数据训练，适用于 **视频会议** 等半身像场景
+* 新增交互式分割应用场景，基于**seed-based SOTA模型RITM** 提供了基于 **人像** 和 **COCO+LVIS** 训练的权重
 * 全新发布的交互式分割工具EISeg，可用于快速标注数据
 * 新增人像分割领域的经典模型 **PortraitNet**，新增Transformer系列 SOTA模型 **SwinTransformer**
 * 优化模型预测的后处理逻辑，提升模型预测精度
@@ -27,22 +27,20 @@
     <a href="https://github.com/linhandev"><img src="https://avatars.githubusercontent.com/u/29757093?v=4" width=75 height=75></a>
 </p>
 
-* 非常感谢 [parap1uie-s](https://github.com/parap1uie-s) 提交了修复代码 [#1078](https://github.com/PaddlePaddle/PaddleSeg/pull/1078) 
-* 非常感谢 [txyugood](https://github.com/txyugood) 贡献了PortraitNet模型
-* 非常感谢 [AlwaysGemini](https://github.com/AlwaysGemini) 提交了修复代码 [#1081](https://github.com/PaddlePaddle/PaddleSeg/pull/1081)、[#1082](https://github.com/PaddlePaddle/PaddleSeg/pull/1082)
 * 非常感谢 [yazheng0307](https://github.com/yazheng0307) 进行了文档的整理工作 [#1075](https://github.com/PaddlePaddle/PaddleSeg/pull/1075)
+* 非常感谢 [parap1uie-s](https://github.com/parap1uie-s) 提交了修复代码 [#1078](https://github.com/PaddlePaddle/PaddleSeg/pull/1078) 
+* 非常感谢 [AlwaysGemini](https://github.com/AlwaysGemini) 提交了修复代码 [#1081](https://github.com/PaddlePaddle/PaddleSeg/pull/1081)、[#1082](https://github.com/PaddlePaddle/PaddleSeg/pull/1082)
 * 非常感谢 [geoyee](https://github.com/geoyee)、[linhandev](https://github.com/linhandev)贡献了交互式分割工具[EISeg](./contribute/EISeg)
-
-**注**：*排名不分先后*
+* 非常感谢 [txyugood](https://github.com/txyugood) 贡献了PortraitNet模型
 
 ------
 
 # New Features
-* CVPR 2021 AutoNUE Semantic Segmentation Track Championship Technical Report is open sourced!
-* A ultra-lightweight portrait segmentation model named PPSeg is open sourced, which is training based on large-scale portrait data collected by Baidu and suitable for scenes such as **video conference**
-* We provide interactive segmentation application scenarios, based on the **seed based SOTA model RITM** and provides weights training on **portrait** and **COCO+LVIS**.
+* CVPR 2021 AutoNUE Semantic Segmentation Track Technical Report is open sourced!
+* An ultra-lightweight portrait segmentation model named PPSeg is open sourced, which is training based on large-scale portrait data and suitable for **video conference**
+* We provide interactive segmentation application scenarios, based on the **seed-based SOTA model RITM** and also provide weights training on **portrait** and **COCO+LVIS**.
 * A newly released interactive segmentation tool **EISeg** can be used to quickly label data
-* Added the classic model **PortraitNet** in the field of portrait segmentation, and added the Transformer series SOTA model **SwinTransformer**
+* Added the popular model **PortraitNet** in the field of portrait segmentation, and added the Transformer series SOTA model **SwinTransformer**
 * We optimize the post-processing logic of model prediction to improve model prediction accuracy
 
 # Bug Fix
@@ -65,10 +63,8 @@
     <a href="https://github.com/linhandev"><img src="https://avatars.githubusercontent.com/u/29757093?v=4" width=75 height=75></a>
 </p>
 
-* Thank you very much [parap1uie-s](https://github.com/parap1uie-s) for submitting the repair code [#1078](https://github.com/PaddlePaddle/PaddleSeg/pull/1078) 
-* Thank you very much [txyugood](https://github.com/txyugood) for contributing the PortraitNet model
-* Thank you very much [AlwaysGemini](https://github.com/AlwaysGemini) for submitting the repair code [#1081](https://github.com/PaddlePaddle/PaddleSeg/pull/1081)、[#1082](https://github.com/PaddlePaddle/PaddleSeg/pull/1082)
 * Thank you very much [yazheng0307](https://github.com/yazheng0307) for organizing the documents [#1075](https://github.com/PaddlePaddle/PaddleSeg/pull/1075)
+* Thank you very much [parap1uie-s](https://github.com/parap1uie-s) for submitting the repair code [#1078](https://github.com/PaddlePaddle/PaddleSeg/pull/1078) 
+* Thank you very much [AlwaysGemini](https://github.com/AlwaysGemini) for submitting the repair code [#1081](https://github.com/PaddlePaddle/PaddleSeg/pull/1081)/[#1082](https://github.com/PaddlePaddle/PaddleSeg/pull/1082)
+* Thank you very much [txyugood](https://github.com/txyugood) for contributing the PortraitNet model
 * Thank you very much [geoyee](https://github.com/geoyee)/[linhandev](https://github.com/linhandev) for contributing the interactive segmentation tool [EISeg](./contribute/EISeg)
-
-**Note**：*In no particular order*
